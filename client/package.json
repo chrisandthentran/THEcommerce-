@@ -1,0 +1,9 @@
+{
+  "name": "client",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"[client] React (Vite) app arrives in Milestone 0.4 (this becomes: vite)\"",
+    "build": "echo \"[client] build configured in Milestone 0.4\""
+  }
+}
