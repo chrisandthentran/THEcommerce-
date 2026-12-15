@@ -1,8 +1,8 @@
-// Turn a display name into a URL-safe slug: "Men's T-Shirts!" -> "mens-t-shirts"
+// Turn a display name into a URL-safe slug
 const slugify = (text) =>
   String(text)
     .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '') // strip accents
+    .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
     .trim()
     .replace(/['"]/g, '')

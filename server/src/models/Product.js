@@ -69,6 +69,13 @@ const productSchema = new mongoose.Schema(
   { timestamps: true },
 );
 
+// Full-text search for the storefront search bar (?q=). 
+// Each collection can only have one text index
+productSchema.index(
+  { name: 'text', description: 'text', tags: 'text' },
+  { name: 'product_text_search', weights: { name: 10, tags: 5, description: 1 } },
+);
+
 // Generate the slug from the name when one isn't provided
 productSchema.pre('validate', function (next) {
   if (!this.slug && this.name) this.slug = slugify(this.name);
