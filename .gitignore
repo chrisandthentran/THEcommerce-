@@ -28,3 +28,6 @@ Thumbs.db
 
 # HTTP Client credentials (copy from http-client.private.env.example.json)
 http-client.private.env.json
+
+# API testing workplace
+server/http
